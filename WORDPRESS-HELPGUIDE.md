@@ -23,4 +23,3 @@ Create your website using your wordpress account. Below given are the steps to c
 Now your website has been created.
 
 ## Setup and Edit Website
-
