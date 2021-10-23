@@ -1,1 +1,10 @@
-Welcome to the wordpress-helpguide wiki!
+# WORDPRESS
+WordPress is a website creation platform. It is the most powerful tool to create websites or blogs. It has all the features which allow you to create either a free site or a premium site. If you are a beginner in website making or blog writing, WordPress is the best option you can use. 
+## Create Your Wordpress Account.
+Before creating your Wordpress blog, you have to create Wordpress account.Follow the below given steps to create your Wordpress account.
+1. Sign up with Wordpress using the [URL](www.wordpress.com)
+
+1. click on 'Start your Website'.
+1. Choose Username on Wordpress from the available Usernames.
+1. Choose a password for the account.
+1. click on 'Create your account'.
