@@ -3,8 +3,9 @@ WordPress is a website creation platform. It is the most powerful tool to create
 ## Create Your Wordpress Account.
 Before creating your Wordpress blog, you have to create Wordpress account.Follow the below given steps to create your Wordpress account.
 1. Sign up with Wordpress using the [URL](www.wordpress.com)
-
+![wordpress account ceation](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/first%20pic.png)
 1. click on 'Start your Website'.
 1. Choose Username on Wordpress from the available Usernames.
 1. Choose a password for the account.
 1. click on 'Create your account'.
+
