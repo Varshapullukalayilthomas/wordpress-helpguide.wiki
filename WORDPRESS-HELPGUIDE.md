@@ -33,3 +33,4 @@ Follow site setup list on the dashboard:
 * Launch your site.
  
 #### Give Your Site a Name.
+![name you site](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%207.png)
