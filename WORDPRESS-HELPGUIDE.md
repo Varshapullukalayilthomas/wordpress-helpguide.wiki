@@ -23,3 +23,12 @@ Create your website using your wordpress account. Below given are the steps to c
 Now your website has been created.
 
 ## Setup and Edit Website
+![site created](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%206.png)
+### Site Setup 
+Follow site setup list on the dashboard:
+* Give your site a name.
+* Update your homepage.
+* Customise your site menu.
+* Confirm your email address.
+* Launch your site.
+ 
