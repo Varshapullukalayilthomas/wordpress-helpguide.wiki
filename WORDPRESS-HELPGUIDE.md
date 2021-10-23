@@ -19,6 +19,6 @@ Create your website using your wordpress account. Below given are the steps to c
 1. Select free domain name.
 ![free domain](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%204.png)
 1. Click on start with a free site. 
-
+![free plan](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%205.png)
  
 Now your website has been created. 
