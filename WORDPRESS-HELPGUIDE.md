@@ -10,4 +10,13 @@ Before creating your Wordpress blog, you have to create Wordpress account.Follow
 1. Choose a password for the account.
 1. click on 'Create your account'.
 
+And now, your Wordpress account has been created.The next step is to create website.
 
+## Create Website
+Create your website using your wordpress account. Below given are the steps to create your website using Wordpress.
+1. Type in domain name.
+
+1. Select free domain name.
+1. Click on start with a free site. 
+ 
+Now your website has been created. 
