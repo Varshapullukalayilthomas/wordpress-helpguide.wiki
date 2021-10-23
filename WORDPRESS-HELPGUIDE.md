@@ -32,3 +32,4 @@ Follow site setup list on the dashboard:
 * Confirm your email address.
 * Launch your site.
  
+#### Give Your Site a Name.
