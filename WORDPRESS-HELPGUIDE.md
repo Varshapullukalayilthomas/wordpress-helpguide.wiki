@@ -5,7 +5,9 @@ Before creating your Wordpress blog, you have to create Wordpress account.Follow
 1. Sign up with Wordpress using the [URL](www.wordpress.com)
 ![wordpress account ceation](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/first%20pic.png)
 1. click on 'Start your Website'.
+![start your website](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%202.png)
 1. Choose Username on Wordpress from the available Usernames.
 1. Choose a password for the account.
 1. click on 'Create your account'.
+
 
