@@ -51,4 +51,6 @@ Follow site setup list on the dashboard:
 1. Click on 'Add new page'.
 1. Select the page you want.
 1. Add title, Content etc.  
+
+![add page](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%2010.png)
   
