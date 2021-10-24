@@ -8,8 +8,7 @@ Before creating your Wordpress blog, you have to create Wordpress account.Follow
 ![start your website](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%202.png)
 1. Choose Username on Wordpress from the available Usernames.
 1. Choose a password for the account.
-1. click on 'Create your account'.
-
+1. click on 'Create Account'.
 And now, your Wordpress account has been created.The next step is to create website.
 
 ## Create Website
@@ -33,4 +32,10 @@ Follow site setup list on the dashboard:
 * Launch your site.
  
 #### Give Your Site a Name.
+* Give your site a name and a tagline which indicates the purpose of the site.
+* Save settings.
+ 
 ![name you site](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%207.png)
+
+##### Update Your Homepage.
+
