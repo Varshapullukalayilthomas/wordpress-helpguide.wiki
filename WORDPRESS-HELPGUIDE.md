@@ -38,4 +38,17 @@ Follow site setup list on the dashboard:
 ![name you site](https://github.com/Varshapullukalayilthomas/wordpress-helpguide/blob/main/pic%207.png)
 
 ##### Update Your Homepage.
+* Set a home page and add pages.
 
+##### To Set Home Page:
+1. Select homepage settings.
+1. Choose static page.
+1. Click on save changes.
+
+##### To Add Pages:
+1. Go to 'My Site'.
+1. Click on 'Pages'.
+1. Click on 'Add new page'.
+1. Select the page you want.
+1. Add title, Content etc.  
+  
